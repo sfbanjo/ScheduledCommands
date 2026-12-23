@@ -1,7 +1,7 @@
 name: ScheduledCommands
-version: 1.0.0
+version: 1.0.1
 main: io.github.sfbanjo.scheduledcommands.ScheduledCommands
-api-version: '26.3'
+api-version: '26.4'
 description: Executes console commands at real-world times and intervals.
 authors:
   - sfbanjo

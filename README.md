@@ -17,14 +17,14 @@ A lightweight **Paper / Purpur 26.3** plugin (Java 25) that executes console com
 
 ## Requirements
 
-- **Server:** Paper or Purpur `26.3` (or compatible)
+- **Server:** `Paper or Purpur 26.4.1` (or compatible)
 - **Java:** `25`
 
 ---
 
 ## Installation
 
-1. Download `ScheduledCommands-1.0.0.jar` from **Releases** (or build it with `./gradlew build`).
+1. Download `ScheduledCommands-1.0.1.jar` from **Releases** (or build it with `./gradlew build`).
 2. Drop the `.jar` into your server's `plugins/` folder.
 3. Start or restart the server to generate `plugins/ScheduledCommands/config.yml`.
 4. Edit `config.yml` and run `/sched reload`.

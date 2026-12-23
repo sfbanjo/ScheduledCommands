@@ -4,7 +4,7 @@ plugins {
 }
 
 group = 'io.github.sfbanjo'
-version = '1.0.0'
+version = '1.0.1'
 
 java {
     toolchain {
@@ -21,7 +21,7 @@ repositories {
 }
 
 dependencies {
-    paperweight.paperDevBundle('26.3.build.220-stable')
+    paperweight.paperDevBundle('26.4.1.build.88-beta')
 }
 
 base {
