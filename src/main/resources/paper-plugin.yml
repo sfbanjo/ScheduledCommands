@@ -5,3 +5,7 @@ api-version: '26.4'
 description: Executes console commands at real-world times and intervals.
 authors:
   - sfbanjo
+permissions:
+  scheduledcommands.admin:
+    description: Allows using all /scheduledcommands (/sched) commands.
+    default: op
